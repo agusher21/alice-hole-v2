@@ -65,6 +65,12 @@ export function showEnd(won: boolean, score: number): void {
   el('title-screen')?.classList.add('hidden');
   const end = el('end-screen');
   end?.classList.remove('hidden');
+  // Hide the in-play HUD + hint: they sit at the same bottom edge as
+  // the end-screen footer and showed through the old overlay.
+  const hud = el('hud-top');
+  if (hud) hud.style.display = 'none';
+  const hint = el('hint');
+  if (hint) hint.style.display = 'none';
   const title = el('end-title');
   if (title) title.textContent = won ? 'THE GATE OPENS' : 'TOO DULL';
   const sub = el('end-sub');

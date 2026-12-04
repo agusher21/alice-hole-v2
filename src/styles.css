@@ -32,7 +32,7 @@ canvas { display: block; }
             background: radial-gradient(ellipse at center, transparent 62%, rgba(20, 50, 20, .22) 100%); }
 .overlay { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center;
            justify-content: center; text-align: center; color: #2a4a1a;
-           font-family: 'Segoe UI', system-ui, sans-serif; background: radial-gradient(ellipse at 50% 62%, rgba(230, 245, 220, .25) 0%, rgba(230, 245, 220, .78) 100%); }
+           font-family: 'Segoe UI', system-ui, sans-serif; background: linear-gradient(180deg, rgba(238, 248, 228, .96) 0%, rgba(224, 241, 212, .97) 100%); }
 .overlay.hidden { display: none; }
 .title { font-size: 76px; font-weight: 800; letter-spacing: .2em; margin: 0 0 6px 0; color: #2a5a1a;
          font-family: Georgia, 'Times New Roman', serif;
