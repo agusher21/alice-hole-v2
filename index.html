@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<title>ALICE HOLE v2 — The Queen's Garden</title>
+</head>
+<body>
+<div id="game-container"><canvas id="game-canvas" aria-label="Playable Three.js game canvas"></canvas></div>
+<div id="vignette"></div>
+<div id="flash"></div>
+
+<div id="hud-top" class="hud" style="display:none">
+  <div id="curiosity-wrap">
+    <div id="curiosity-label">✦ CURIOSITY</div>
+    <div id="curiosity-bar-outer"><div id="curiosity-bar"></div></div>
+    <div id="curiosity-num">100</div>
+    <div id="size-badge">SIZE · NORMAL</div>
+  </div>
+  <div id="score-wrap">
+    <div id="score">0</div>
+    <div id="depth">DISTANCE 0 m</div>
+    <div id="cups">☕ TEACUPS 0</div>
+  </div>
+</div>
+<div id="combo" class="hud"></div>
+<div id="hint" class="hud" style="display:none">WASD / ARROWS — steer &nbsp;·&nbsp; MOUSE — steer &nbsp;·&nbsp; SPACE / CLICK — curiosity pulse &nbsp;·&nbsp; R — restart</div>
+
+<div id="title-screen" class="overlay">
+  <h1 class="title">ALICE HOLE</h1>
+  <div class="subtitle">THE QUEEN'S GARDEN</div>
+  <div class="tagline">Alice is running through the Queen's garden, chasing the White
+    Rabbit past hedges, roses and croquet hoops. Her Curiosity keeps her
+    running: feed it with teacups, dodge the Cheshire Cat and the card
+    soldiers, and mind what you eat and drink — cake makes you big, the
+    bottle makes you small. Reach the garden gate at 230&nbsp;m before the
+    run gets boring.</div>
+  <div class="controls">
+    <b>WASD / ARROWS</b> — steer the run &nbsp;&nbsp; <b>MOUSE</b> — steer<br>
+    <b>SPACE / CLICK</b> — curiosity pulse (repels the Cat, costs 6 curiosity)<br>
+    <b style="color:#a06000">🍰 Eat Me</b> — GROW: bigger, faster, faster drain &nbsp;·&nbsp;
+    <b style="color:#2a7a8a">🧪 Drink Me</b> — SHRINK: slower drain, smaller target<br>
+    Collect <b style="color:#a03a5a">☕ teacups</b> to stay curious &nbsp;·&nbsp; watches &amp; keys add score
+  </div>
+  <div class="press">— PRESS ENTER TO RUN —</div>
+  <div class="foot">ALICE IN WONDERLAND (1865) · PUBLIC DOMAIN · THREE.JS · MESHY GAME ON</div>
+</div>
+
+<div id="end-screen" class="overlay hidden">
+  <h1 class="title" id="end-title">THE GATE OPENS</h1>
+  <div class="subtitle" id="end-sub">CURIOSITY CARRIED YOU HOME</div>
+  <div class="result-score" id="end-score">SCORE 0</div>
+  <div class="press">— PRESS ENTER TO RUN AGAIN —</div>
+  <div class="foot">ALICE HOLE v2 · MESHY GAME ON · PROCEDURAL MODELS</div>
+</div>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
