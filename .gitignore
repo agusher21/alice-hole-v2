@@ -5,3 +5,8 @@ artifacts/
 *.log
 .DS_Store
 tools/shots/
+tools/video-frames-v2/
+tools/scene*.mp4
+tools/video-nocap.mp4
+tools/concat.txt
+tools/probe-v2/
